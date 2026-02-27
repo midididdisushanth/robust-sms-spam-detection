@@ -12,6 +12,17 @@ This project builds a robust machine learning pipeline to classify SMS messages 
 - Baseline: Multinomial Naive Bayes
 - Improved: Logistic Regression (class_weight='balanced')
 
+## 📸 Application Screenshots
+
+### 🏠 Home Interface
+![Home UI](assets/ui_home.png)
+
+### 🚨 Spam Detection Example
+![Spam Example](assets/spam_prediction.png)
+
+### ✅ Ham Detection Example
+![Ham Example](assets/ham_prediction.png)
+
 ## 📈 Evaluation Metrics
 - Accuracy
 - Precision
